@@ -1,15 +1,34 @@
 # Claude Code session state
 .claude/
 
+# Databricks CLI working dir
+.databricks/
+
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
 .env
+.pytest_cache/
+.ruff_cache/
+
+# uv
+uv.lock
+
+# MLflow local tracking store
+mlruns/
+mlartifacts/
 
 # Notebooks
 .ipynb_checkpoints/
+
+# Generated artifacts (EDA plots, model bundles)
+artifacts/
+*.png
+*.jpg
+!docs/**/*.png
+!docs/**/*.jpg
 
 # OS
 .DS_Store
