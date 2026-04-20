@@ -1,0 +1,19 @@
+command:
+  - "uvicorn"
+  - "app.app:app"
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8000"
+
+env:
+  - name: GROCERY_INFERENCE
+    value: "serving"
+  - name: GROCERY_SOURCE
+    value: "uc"
+  - name: GROCERY_CATALOG
+    value: "workshop_vibe_coding"
+  - name: GROCERY_SCHEMA
+    value: "hasan_jithin"
+  - name: GROCERY_ENDPOINT
+    value: "grocery-forecast-hasan-jithin"
